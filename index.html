@@ -129,7 +129,20 @@
 }
 
 
-    /* Footer */
+    
+.about-grid{display:grid;grid-template-columns:1.3fr .9fr;gap:40px;align-items:center;margin-top:30px;}
+.about-text h3{font-size:28px;margin-bottom:20px;background:linear-gradient(90deg,#59a5ff,#7bf1a8);-webkit-background-clip:text;background-clip:text;color:transparent;}
+.about-text p{font-size:17px;color:#cbd5e1;margin-bottom:18px;line-height:1.8;}
+.about-cards{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;}
+.info-card{background:rgba(255,255,255,.05);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.08);padding:22px;border-radius:18px;transition:.35s;}
+.info-card:hover{transform:translateY(-8px);border-color:#59a5ff;box-shadow:0 20px 45px rgba(89,165,255,.18);}
+.info-card h3{font-size:15px;color:#7bf1a8;margin-bottom:8px;}
+.info-card p{font-size:24px;font-weight:700;margin:0;}
+.info-card span{color:#94a3b8;font-size:14px;}
+@media(max-width:900px){.about-grid{grid-template-columns:1fr}.about-cards{grid-template-columns:1fr}}
+
+
+/* Footer */
     footer { border-top: 1px solid rgba(255,255,255,0.06); padding: 2rem 0 3rem; color: var(--muted); }
 
     /* Responsive */
@@ -184,20 +197,21 @@
 
     <!-- About -->
     <section id="about" aria-labelledby="about-title">
-  <h2 id="about-title">About</h2>
-  <p>
-    I'm <strong>Naman Shetty</strong>, a <strong>Data Analyst at TransUnion GCC</strong> with experience leveraging
-    <strong>SQL, R, Excel, and Python</strong> to solve business problems through consumer behavior analysis,
-    lending strategy optimization, benchmarking, and revenue opportunity identification.
-  </p>
-  <p>
-    Beyond analytics, I build end-to-end <strong>Machine Learning and Generative AI</strong> solutions using
-    <strong>PyTorch, Hugging Face, LangChain, TensorFlow, Docker, and Azure</strong>. My work focuses on
-    explainable AI, NLP, predictive analytics, and intelligent automation with an emphasis on production-ready applications.
-  </p>
-  <p>
-    I enjoy bridging business and technology by transforming complex data into actionable insights and scalable AI solutions.
-  </p>
+<h2 id="about-title">About Me</h2>
+<div class="about-grid">
+<div class="about-text">
+<h3>Data Analyst • AI & Machine Learning</h3>
+<p>I'm <strong>Naman Shetty</strong>, a <strong>Data Analyst at TransUnion GCC</strong> specializing in consumer behavior analytics, lending strategy optimization, benchmarking, and revenue opportunity identification using <strong>SQL, R, Excel, and Python</strong>.</p>
+<p>Beyond analytics, I build production-ready <strong>Machine Learning and Generative AI</strong> solutions using <strong>PyTorch, Hugging Face, LangChain, TensorFlow, Docker, and Azure</strong>, with a focus on explainable AI, NLP, and intelligent automation.</p>
+<p>I enjoy bridging business and technology by transforming complex data into actionable insights and scalable AI solutions that create measurable business value.</p>
+</div>
+<div class="about-cards">
+<div class="info-card"><h3>Current Role</h3><p>Data Analyst</p><span>TransUnion GCC</span></div>
+<div class="info-card"><h3>Projects</h3><p>15+</p><span>AI • ML • Analytics</span></div>
+<div class="info-card"><h3>Domain</h3><p>FinTech</p><span>Consumer & Lending Analytics</span></div>
+<div class="info-card"><h3>Certification</h3><p>Azure</p><span>Microsoft Certified</span></div>
+</div>
+</div>
 </section>
 
     <!-- Education -->
